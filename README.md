@@ -1,5 +1,7 @@
 # AI Platform UI Prototype
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1a497d64-aa87-4aba-9196-3eb6321ff631" />
 
+I reviewed UIs of OpenAI Playground, Hugging Face, and Anthropic Claude. Based on their core patterns, I designed my interface directly in code instead of a separate design tool (Figma/XD). The following screenshots illustrate my design decisions.
 A modern, responsive frontend prototype that surveys and reimagines AI platform interfaces with a focus on user experience and accessibility.
 
 ## 🔍 Research
